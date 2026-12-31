@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+      name="description"
+      content="Royal Blendz Barbershop in Warrensville Heights, Ohio. Explore services, view our work, and call the shop to arrange your next visit."
+    >
+
+    <title>Royal Blendz Barbershop | Warrensville Heights</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+    <style>
+      /* Gallery imagery: frame the actual haircut, not the screenshot UI. */
+      #work .instagram-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+      }
+      #work .work-photo {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 1 / 1;
+        padding: 0;
+        overflow: hidden;
+        background: #111;
+        border: 1px solid #111;
+        box-sizing: border-box;
+      }
+      #work .work-photo::before,
+      #work .work-photo::after {
+        content: none;
+      }
+      #work .work-photo img {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        object-fit: cover;
+      }
+      #work .work-credit {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, .8);
+        color: white;
+        font-size: 10px;
+        padding: 4px 6px;
+      }
+      @media (max-width: 850px) {
+        #work .instagram-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+    </style>
+
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header>
+      <a class="logo" href="#home" aria-label="Royal Blendz home">
+        <img src="assets/logo.png" alt="Royal Blendz Barbershop">
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">Our Story</a>
+        <a href="#work">Our Work</a>
+        <a href="#booking">Plan Your Visit</a>
+        <a href="#visit">Location</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero video -->
+      <section class="hero" id="home">
+        <div class="video-frame">
+          <video
+            id="shop-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Royal Blendz barbershop highlights"
+          >
+            <source src="barbershop-video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">
+            ROYAL BLENDZ · WARRENSVILLE HEIGHTS, OHIO
+          </p>
+
+          <h1>
+            Fresh cuts.<br>
+            Royal confidence.
+          </h1>
+
+          <p>Come experience a royal treatment.</p>
+
+          <div class="actions">
+            <a class="button" href="tel:+12168357979">
+              Call to Book ↗
+            </a>
+
+            <a
+              class="button outline"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=4608+Green+Road+Warrensville+Heights+Ohio+44128"
+            >
+              Get Directions ↗
+            </a>
+          </div>
+        </div>
+
+        <a class="scroll" href="#intro">Explore the shop ↓</a>
+
+        <button
+          class="video-control"
+          id="video-toggle"
+          type="button"
+          aria-controls="shop-video"
+        >
+          Pause video
+        </button>
+      </section>
+
+      <!-- Introduction -->
+      <section class="intro wrap reveal" id="intro">
+        <p class="eyebrow">CRAFT. CONFIDENCE. COMMUNITY.</p>
+
+        <h2>Look sharp. Feel royal.</h2>
+
+        <p class="muted">
+          Seven years of helping people look and feel their best.
+          At Royal Blendz, your visit is about a great cut, good
+          conversation, and service that brings you back.
+        </p>
+
+        <p class="micro">WALK-INS &amp; APPOINTMENTS WELCOME</p>
+      </section>
+
+      <!-- Services and prices -->
+      <section class="wrap services reveal" id="services">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">THE DETAILS MAKE THE DIFFERENCE</p>
+            <h2>Services &amp; prices.</h2>
+          </div>
+
+          <a class="text-link" href="tel:+12168357979">
+            Call to Book ↗
+          </a>
+        </div>
+
+        <div class="service-list">
+          <article>
+            <h3>Adult Haircut</h3>
+            <strong>$40+</strong>
+          </article>
+
+          <article>
+            <h3>Beard Service</h3>
+            <strong>$40</strong>
+            <p>Standalone beard service.</p>
+          </article>
+
+          <article>
+            <h3>Youth Haircut</h3>
+            <strong>$30</strong>
+            <p>Ages 13 and up.</p>
+          </article>
+
+          <article>
+            <h3>Children’s Haircut</h3>
+            <strong>$25</strong>
+            <p>Ages 12 and under.</p>
+          </article>
+
+          <article>
+            <h3>Senior Haircut</h3>
+            <strong>$30</strong>
+            <p>Ages 75 and up.</p>
+          </article>
+
+          <article>
+            <h3>Color</h3>
+            <strong>$20</strong>
+          </article>
+
+          <article>
+            <h3>Hair Wash</h3>
+            <strong>$5</strong>
+          </article>
+        </div>
+
+        <p class="note">
+          Call to discuss your service and availability.
+          No booking deposit is required.
+        </p>
+      </section>
+
+     
+<!-- Shop Story -->
+<section class="story wrap reveal" id="about">
+
+  <!-- Left Column: Our Story -->
+  <div>
+    <p class="eyebrow">OUR STORY</p>
+
+    <h2>Built on service. Carried with pride.</h2>
+
+    <p class="muted">
+      Royal Blendz Barbershop is an independently owned
+      barbershop built on a simple belief: every person
+      who walks through our doors deserves to experience
+      the Royal Treatment.
+    </p>
+
+    <p class="muted">
+      For seven years, we have been committed to serving
+      the Warrensville Heights community by providing
+      quality haircuts, personalized grooming services,
+      and a welcoming environment where every customer
+      feels valued, respected, and appreciated.
+    </p>
+
+    <p class="muted">
+      We take pride in our talented team of barbers,
+      who bring skill, creativity, and modern techniques
+      to every chair. From timeless classics to the latest
+      styles, our team is dedicated to customizing each
+      service to reflect your individual personality
+      and preferences.
+    </p>
+
+    <!-- Award Highlight -->
+    <div class="award-highlight">
+      <span class="award-label">
+        2025 BUSINESSRATE RECOGNITION
+      </span>
+
+      <h3>Ranked #1 Barbershop</h3>
+
+      <strong>Warrensville Heights, Ohio 44128</strong>
+
+      <p>
+        This recognition reflects our commitment to
+        excellence, customer satisfaction, and the trust
+        of the community we are proud to serve.
+      </p>
+    </div>
+
+    <p class="muted">
+      More than a barbershop, Royal Blendz is a place
+      where confidence is restored, relationships are
+      built, and every customer receives the attention
+      they deserve. Conveniently located just minutes
+      from where you want to be, we look forward to
+      welcoming you into our chairs.
+    </p>
+
+    <h3>Our purpose is simple. We serve you.</h3>
+
+    <a class="text-link" href="#booking">
+      Experience the Royal Treatment ↗
+    </a>
+  </div>
+
+  <!-- Right Column: Full-Size Shop Picture -->
+  <figure class="story-photo story-award">
+    <img
+      src="assets/image.png"
+      alt="Inside Royal Blendz Barbershop"
+      loading="lazy"
+    >
+  </figure>
+
+</section>
+
+
+      <!-- Work gallery: haircut photos -->
+      <section class="wrap reveal" id="work">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">THE WORK SPEAKS</p>
+            <h2>Fresh from the chair.</h2>
+          </div>
+
+          <a
+            class="text-link"
+            href="https://www.instagram.com/royal_blendz_barbershop/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Follow the Shop ↗
+          </a>
+        </div>
+
+        <div class="instagram-grid">
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8538.webp" alt="Straight-razor shave and sculpted beard" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 36%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8529.webp" alt="Textured top with a clean taper fade" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 49%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8536.webp" alt="Braided style with a custom shaved design" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 36.4%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8535.webp" alt="Short natural haircut with tapered sides" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 52%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8537.webp" alt="Child’s haircut with a shaved side design" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 55%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8530.webp" alt="Braids with a clean temple taper" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 18%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8532.webp" alt="Classic short haircut and groomed gray beard" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 36%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8531.webp" alt="Textured high top and crisp line-up" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 40%;">
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8534.webp" alt="High-top fade and sharp line-up" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 41%;">
+            <span class="work-credit">Photo: @barber_hendricks</span>
+          </div>
+
+          <div class="instagram-slot work-photo">
+            <img src="assets/IMG_8533.webp" alt="Curly high top with precision line-up" loading="lazy" decoding="async" width="942" height="2048" style="object-position: center 33%;">
+            <span class="work-credit">Photo: @barber_hendricks</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop-managed booking -->
+      <section class="contact" id="booking">
+        <div class="wrap reveal">
+          <p class="eyebrow">FIND YOUR CHAIR</p>
+
+          <h2>Your style. The right barber.</h2>
+
+          <p>
+            Tell us the service you’re looking for and when you’d
+            like to visit. Call Royal Blendz, and we’ll help connect
+            you with a barber based on your service and availability.
+          </p>
+
+          <a class="button" href="tel:+12168357979">
+            Call to Book · 216-835-7979 ↗
+          </a>
+
+          <p class="note">
+            Walk-ins are welcome. Call ahead to check availability.
+          </p>
+
+          <p>
+           <a class="text-link" href="mailto:royalblendz216@gmail.com">
+            Email the Shop ↗
+          </a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Location, hours, and map -->
+      <section class="visit" id="visit">
+        <div class="wrap visit-grid">
+          <div class="reveal">
+            <p class="eyebrow">WARRENSVILLE HEIGHTS, OHIO</p>
+
+            <h2>Visit Royal Blendz.</h2>
+
+            <address>
+              4608 Green Road<br>
+              Warrensville Heights, Ohio 44128
+            </address>
+
+            <p>
+              <a class="text-link" href="tel:+12168357979">
+                216-835-7979
+              </a>
+            </p>
+
+            <a
+              class="button"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=4608+Green+Road+Warrensville+Heights+Ohio+44128"
+            >
+              Get Directions ↗
+            </a>
+          </div>
+
+          <div class="hours reveal">
+            <h3>Plan your visit</h3>
+
+            <p>
+              <span>Shop hours</span>
+              <strong>9 a.m.–7 p.m.</strong>
+            </p>
+
+            <p>
+              <span>Visits</span>
+              <strong>Walk-ins &amp; appointments</strong>
+            </p>
+
+            <p class="note">
+              Please call to confirm opening days and availability.
+            </p>
+
+            <p class="payment">
+              Cash · Cash App · Zelle · Apple Pay
+            </p>
+          </div>
+
+          <iframe
+            class="map"
+            title="Map of Royal Blendz at 4608 Green Road"
+            loading="lazy"
+            src="https://maps.google.com/maps?q=4608%20Green%20Road%20Warrensville%20Heights%20Ohio%2044128&amp;output=embed"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="wrap footer-grid">
+        <a class="logo" href="#home" aria-label="Royal Blendz home">
+          <img src="assets/logo.png" alt="Royal Blendz Barbershop">
+        </a>
+
+        <div>
+          <p>
+            4608 Green Road<br>
+            Warrensville Heights, Ohio 44128
+          </p>
+
+          <a href="tel:+12168357979">216-835-7979</a>
+        </div>
+
+        <div>
+          <p>
+            <a href="mailto:royalblendz216@gmail.com">
+                royalblendz216@gmail.com
+          </a>
+          </p>
+
+          <a
+            href="https://www.instagram.com/royal_blendz_barbershop/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @royal_blendz_barbershop ↗
+          </a>
+        </div>
+      </div>
+
+      <p class="copyright">
+        Royal Blendz Barbershop · Come experience a royal treatment.
+      </p>
+    </footer>
+  </body>
+</html>
